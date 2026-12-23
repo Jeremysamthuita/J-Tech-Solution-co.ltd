@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio &amp; Projects | J-Techtronic Solutions</title>
+  <meta name="description" content="Explore featured software, web application, safety tech, and cross-border networking builds by J-Techtronic Solutions, plus live public GitHub repositories.">
+  <meta name="keywords" content="J-Techtronic Projects, QuadAnon, 360 Smart Campus, SOS Radar, CUK Wayfinding, Nakuru Juba Network, GitHub Portfolio">
+  <meta name="author" content="Jeremiah T. Ndumbi, J-Techtronic Solutions Company Ltd.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#c9971e" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0c0e13" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" id="canonical-link" href="">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="J-Techtronic Solutions Company Ltd.">
+  <meta property="og:title" content="Portfolio &amp; Projects | J-Techtronic Solutions">
+  <meta property="og:description" content="Selected software, networking, and web engineering deployments plus live GitHub builds.">
+  <meta property="og:url" id="og-url-meta" content="">
+  <meta property="og:image" content="assets/img/company-logo.png">
+  <meta property="og:locale" content="en_KE">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Portfolio &amp; Projects | J-Techtronic Solutions">
+  <meta name="twitter:description" content="Selected software, networking, and web engineering deployments plus live GitHub builds.">
+  <meta name="twitter:image" content="assets/img/company-logo.png">
+  <link rel="icon" type="image/png" href="assets/img/company-logo.png">
+  <link rel="apple-touch-icon" href="assets/img/company-logo.png">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div id="site-topbar" class="topbar"></div>
+  <header id="site-navbar" class="navbar"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb">Home / Projects</div>
+        <h1>Featured Portfolio &amp; Case Studies</h1>
+        <p>Selected software, networking, branding, and web engineering projects delivered by J-Techtronic Solutions.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="catalog-controls">
+          <div class="filter-pills" id="project-filters"></div>
+        </div>
+        <div class="projects-grid" style="grid-template-columns:repeat(auto-fit,minmax(270px,1fr));" data-render="projects"></div>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow blue">Open Source &amp; Builds</span>
+            <h2 class="section-title">Live From GitHub</h2>
+            <p class="section-sub">Public repositories synced directly from our founder's GitHub profile.</p>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <button type="button" class="btn btn-outline btn-sm" id="refresh-github-btn">Refresh Repos</button>
+            <a href="#" target="_blank" rel="noopener" data-company-href="github" class="btn btn-dark btn-sm">GitHub Profile ↗</a>
+          </div>
+        </div>
+        <div class="projects-grid" id="github-repos-grid" style="grid-template-columns:repeat(auto-fit,minmax(270px,1fr));"></div>
+      </div>
+    </section>
+
+    <section class="cta-banner">
+      <div class="container cta-inner">
+        <div>
+          <h2>Have a Project in Mind?</h2>
+          <p>Tell us what you're building and we'll propose a tailored architecture and timeline.</p>
+        </div>
+        <a href="contact.html" class="btn btn-white btn-lg">Start a Project →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="footer"></footer>
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

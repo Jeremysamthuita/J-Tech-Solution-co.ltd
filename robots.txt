@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+
+# After deploying, replace REPLACE_WITH_YOUR_DOMAIN with your live Netlify or Vercel host (e.g. yoursite.netlify.app)
+Sitemap: REPLACE_WITH_YOUR_DOMAIN/sitemap.xml
